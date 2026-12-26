@@ -1,0 +1,27 @@
+{
+  "name": "ボランティアキロク｜ボランティア活動の時間と認定証",
+  "short_name": "ボランティアキロク",
+  "description": "生徒：学年・組・番号・名前（名簿の貼り付け）。活動：日付・名前・場所・分野（地域・学校・福祉・環境・募金・災害・その他）・時間。参加：活動ごとに参加した生徒をチェック（時間を人ごとに変えられる）。生徒の報告：報告用リンク（QR）を配ると、生",
+  "id": "/volunteer-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
